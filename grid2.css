@@ -1,0 +1,60 @@
+.container{
+ width: 600px;
+ height: 300px;
+ background-color: azure;
+ /* display: grid; */
+ display: inline-grid;
+ /* grid-template-rows: repeat(3, 1fr); */
+ /* grid-template-rows: repeat(4, 1fr); */
+ /* grid-template-rows: repeat(5, 1fr); */
+ grid-template-rows: 1fr 1fr 1fr;
+ grid-template-columns: repeat(3, 1fr);
+ /* grid-template-columns: repeat(5, 1fr); */
+ /* row-gap: 20px;
+ column-gap: 20px; */
+ /* grid-gap: 20px 30px; row and column gap */
+ grid-gap: 30px;
+ /* justify-items -> Horizontally kaam karta hai  */
+ /* justify-items: start; */
+ /* justify-items: end; */
+ /* justify-items: center; */
+ 
+ /* align-items -> Vertically Kaam karta hai */
+ /* align-items: start; */
+ /* align-items: end; */
+ /* align-items: center; */
+
+ /* ye horizontally and vertically work karta hai  */
+ place-items: center;
+}
+.item{
+    height: 50px;
+    width: 100px;
+    background-color: greenyellow;
+    border: 2px solid black;
+    text-align: center;
+}
+.one{
+    /* For column  */
+    /* grid-column-start: 1;
+    grid-column-end: 4; */
+    /* grid-column: 1/4; */
+    /* grid-column: 2/4; */
+
+    /* justify-self -> single item ke liye horizontally; */
+    /* justify-self: end; */
+
+    place-self: start;
+}
+.two{
+    /* for Row  */
+    /* grid-row-start: 1;
+    grid-row-end: 4; */
+    /* grid-row: 1/4; */
+    /* grid-row: 1/4; */
+
+    /* align-self -> single item ke liye vertically; */
+    /* align-self: start; */
+    /* align-self: end; */
+    align-self: center;
+}

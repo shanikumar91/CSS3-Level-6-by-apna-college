@@ -1,0 +1,46 @@
+#container{
+    height: 600px;
+    width: 600px;
+    margin: auto;
+    display: grid;
+    grid-template-rows: repeat(12, 1fr);
+    grid-template-columns: repeat(12, 1fr);
+    grid-gap: 10px;
+    grid-row-start: 1;
+}
+.box{
+    background-color: pink;
+}
+h1{
+    text-align: center;
+}
+.one{
+    grid-column-start: 1;
+    grid-column-end: 13;
+}
+.two{
+    grid-row-start: 2;
+    grid-row-end: 11;
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+.three{
+    grid-column-start: 4;
+    grid-column-end: 10;
+}
+.four{
+    grid-column-start: 10;
+    grid-column-end: 13;
+    grid-row-start: 2;
+    grid-row-end: 11;
+}
+.five{
+    grid-row-start: 3;
+    grid-row-end: 11;
+    grid-column-start: 4;
+    grid-column-end: 10;
+}
+.six{
+    grid-column-start: 1;
+    grid-column-end: 13;
+}
